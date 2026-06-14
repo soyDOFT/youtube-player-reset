@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YouTube Player Reset — Options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <h1>YouTube Player Reset</h1>
+
+  <label class="row toggle">
+    <input type="checkbox" id="autoReload">
+    <span>Auto-reload when the player shows an error ("Something went wrong")</span>
+  </label>
+
+  <label class="row">
+    <span>Max auto-reload attempts per video</span>
+    <input type="number" id="maxRetries" min="0" max="10" step="1">
+  </label>
+  <p class="hint">Uses an increasing delay between attempts, then stops so a permanently broken video doesn't loop. Set to 0 to disable retries while keeping the manual button.</p>
+
+  <fieldset class="row">
+    <legend>After a reload, resume playback at…</legend>
+    <label class="radio"><input type="radio" name="resumeMode" value="resume"> Current time <em>(recommended)</em></label>
+    <label class="radio"><input type="radio" name="resumeMode" value="restart"> Beginning of the video</label>
+  </fieldset>
+
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "youtube-player-reset",
+  "version": "1.1.0",
+  "description": "Firefox extension that adds a reset button to the YouTube player (watch pages + Shorts) and can auto-reload on the error screen.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "web-ext run",
+    "lint": "web-ext lint",
+    "build": "web-ext build",
+    "sign": "web-ext sign --channel=unlisted",
+    "sign:listed": "web-ext sign --channel=listed --amo-metadata=amo-metadata.json"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "web-ext": "^10.4.0"
+  }
+}
