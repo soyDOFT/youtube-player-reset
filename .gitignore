@@ -4,3 +4,4 @@ web-ext-artifacts/
 *.zip
 npm-debug.log*
 .DS_Store
+.amo-upload-uuid
