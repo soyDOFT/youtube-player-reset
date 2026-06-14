@@ -7,7 +7,7 @@
     },
     "approval_notes": "Plain Manifest V3 content-script extension for Firefox. No remote code, no bundler/minifier. Only the 'storage' permission is used (for the options page); host access is limited to the https://www.youtube.com/* content-script match."
   },
-  "categories": { "firefox": ["appearance", "photos-music-video", "general"]  },
+  "categories": { "firefox": ["appearance", "photos-music-videos"]  },
   "summary": {
     "en-US": "Adds a reset/reload button to the YouTube player on watch pages and Shorts (simply reloads the player, not the whole page), with optional auto-reload when the player shows an error."
   }
